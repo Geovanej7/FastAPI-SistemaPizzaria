@@ -1,0 +1,9 @@
+criar ambiente: python -m venv venv
+rodar ambiente: venv\Scripts\activate
+baixar dependencias: pip install fastapi uvicorn sqlalchemy passlib[bcrypt] python-jose[cryptography] python-dotenv python-multipart
+rodar o projeto: uvicorn main:app --reload
+instalar serviço de migration: pip install alembic
+iniciar serviço de migration: alembic init alembic
+rodar a migration: alembic revision --autogenerate -m "Initial migration"
+executar alterações no banco: alembic upgrade head
+
